@@ -1,0 +1,50 @@
+:root {
+  --bg: #0a0a0a;
+  --text: #55ff55;
+  --text-dim: #22aa22;
+  --text-bright: #88ff88;
+  --text-white: #dddddd;
+  --text-amber: #ffaa55;
+  --text-cyan: #55ffff;
+  --border: #1a3a1a;
+  --font: 'Courier New', 'Lucida Console', Monaco, monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.5;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: var(--text);
+  color: var(--bg);
+}
+
+input, button {
+  font-family: var(--font);
+  border: none;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (min-width: 768px) {
+  html, body {
+    font-size: 16px;
+  }
+}

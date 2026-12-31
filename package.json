@@ -1,0 +1,32 @@
+{
+  "name": "parallax",
+  "version": "0.1.0",
+  "description": "Parallax: The Lost Early Chapters — a text-parser adventure with audio immersion",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+    "typecheck": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "lint": "eslint .",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@sveltejs/adapter-static": "^3.0.10",
+    "@sveltejs/kit": "^2.63.0",
+    "@sveltejs/vite-plugin-svelte": "^7.1.2",
+    "@types/node": "^25.9.2",
+    "eslint": "^9.39.4",
+    "eslint-plugin-svelte": "^3.19.0",
+    "globals": "^16.5.0",
+    "svelte": "^5.56.0",
+    "svelte-check": "^4.6.0",
+    "typescript": "^5.0.0",
+    "typescript-eslint": "^8.61.1",
+    "vite": "^8.0.0"
+  }
+}
